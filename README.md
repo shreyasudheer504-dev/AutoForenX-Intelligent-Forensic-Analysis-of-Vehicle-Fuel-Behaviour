@@ -126,14 +126,5 @@ AutoForenX provides an intelligent approach to vehicle monitoring and forensic a
 - SALMANUL FARIS 
 - SHEIZA MACKBOOL SHAFEEK PADATH 
 
-## ▶️ How to Run the Project
-1. Clone the GitHub repository.
-2. Install the required dependencies.
--pip install -r requirements.txt
-3. Run the Flask application.
--python app.py
-4. Open the browser and access:
--http://127.0.0.1:5000/
-
 **GitHub Repository:**  
 https://github.com/shreyasudheer504-dev/fuel-spam-project
