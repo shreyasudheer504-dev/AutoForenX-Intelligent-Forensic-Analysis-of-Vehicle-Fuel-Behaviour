@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AutoForenX | Login</title>
+  <link rel="stylesheet" href="AutoForenX.css">
+</head>
+
+<body class="auth-body">
+
+<div class="auth-container">
+
+  <!-- LEFT -->
+  <div class="auth-left">
+    <img src="logo.png" class="login-logo">
+    <p>Intelligent Vehicle Monitoring System</p>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="auth-right">
+
+    <!-- LOGIN -->
+    <div id="loginBox">
+      <h2>Login</h2>
+
+      <input id="loginPhone" placeholder="Username or Phone Number">
+      <input id="loginPassword" type="password" placeholder="Password">
+
+      <button onclick="login()">Login</button>
+      <p class="forgot-link">
+        <span onclick="showForgotPassword()">
+          Forgot Password?
+        </span>
+      </p>
+
+      <p id="loginMsg"></p>
+
+      <p class="switch">
+        New user? <span onclick="showRegister()">Register</span>
+      </p>
+    </div>
+
+    <!-- REGISTER -->
+      <div id="registerBox" style="display:none;">
+        <h2>Create Account</h2>
+
+        <input id="regName" placeholder="Full Name">
+        <input id="regPhone" placeholder="Phone Number">
+        <input id="regPassword" type="password" placeholder="Password">
+        <input id="regEmail" placeholder="Email (optional)">
+
+        <!-- 🔴 FIX -->
+        <button type="button" onclick="sendOTP()">Send OTP</button>
+
+        <div id="otpBox" style="display:none; margin-top:12px;">
+          <input id="otpInput" placeholder="Enter OTP">
+
+          <!-- 🔴 FIX -->
+          <button type="button" onclick="verifyOTP()">Verify OTP</button>
+
+          <p id="timer"></p>
+        </div>
+
+        <div id="forgotBox" style="display:none;">
+
+          <h2>Reset Password</h2>
+
+          <input id="forgotPhone"
+                placeholder="Phone Number">
+
+          <button onclick="sendResetOTP()">
+            Send OTP
+          </button>
+
+          <div id="resetOtpBox"
+              style="display:none;">
+
+            <input id="resetOtp"
+                  placeholder="Enter OTP">
+
+            <input id="newPassword"
+                  type="password"
+                  placeholder="New Password">
+
+            <button onclick="resetPassword()">
+              Reset Password
+            </button>
+
+          </div>
+
+          <p id="forgotMsg"></p>
+
+          <p class="switch">
+            Back to Login?
+            <span onclick="showLogin()">
+              Login
+            </span>
+          </p>
+
+        </div>
+
+        <p id="regMsg"></p>
+
+        <p class="switch">
+          Already registered? <span onclick="showLogin()">Login</span>
+        </p>
+      </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
