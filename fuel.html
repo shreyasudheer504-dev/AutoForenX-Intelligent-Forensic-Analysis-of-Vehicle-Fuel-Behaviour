@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fuel & Mileage</title>
+  <link rel="stylesheet" href="AutoForenX.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body onload="loadUser(); startLiveData();">
+
+<div class="topbar">
+  <div class="brand">
+    <img src="logo.png" class="top-logo">
+  </div>
+
+  <div class="top-right">
+    <span id="username"></span>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+
+<div class="main">
+<div class="sidebar">
+
+  <a href="AutoForenX.html" class="nav-link" data-title="Dashboard">
+    <i class="fa-solid fa-gauge-high"></i>
+  </a>
+
+  <a href="fuel.html" class="nav-link" data-title="Fuel">
+    <i class="fa-solid fa-gas-pump"></i>
+  </a>
+
+  <a href="smoke.html" class="nav-link" data-title="Smoke">
+    <i class="fa-solid fa-smog"></i>
+  </a>
+
+  <a href="service.html" class="nav-link" data-title="Service">
+    <i class="fa-solid fa-screwdriver-wrench"></i>
+  </a>
+
+</div>
+
+  <div class="dashboard">
+    <h2>Fuel & Mileage</h2>
+
+    <div class="panel">
+      <h3>Fuel Behavior</h3>
+      <p>Fuel Level: <b id="fuelValue">--</b></p>
+      <p>Status: <b id="fuelStatus">--</b></p>
+      <p>Speed: <b id="speedValue">--</b> km/h</p>
+    </div>
+
+    <div class="panel alert-box" id="fuelPageAlert">
+      Checking fuel status...
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
