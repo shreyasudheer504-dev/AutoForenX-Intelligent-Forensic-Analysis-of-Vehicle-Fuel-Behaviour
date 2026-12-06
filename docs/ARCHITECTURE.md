@@ -6,7 +6,8 @@ working flow of the AutoForenX project.
 
 ## Architecture Diagram
 
-![AutoForenX Architecture]("C:\Users\VICTUS\Downloads\ChatGPT Image Dec 6, 2026, 11_02_44 AM.jpg")
+<img width="1536" height="1024" alt="ChatGPT Image Dec 6, 2026, 11_02_44 AM" src="https://github.com/user-attachments/assets/7c9030a0-fa01-49db-99dd-10589dfbecb1" />
+
 
 ## Main Components
 - Frontend Dashboard
