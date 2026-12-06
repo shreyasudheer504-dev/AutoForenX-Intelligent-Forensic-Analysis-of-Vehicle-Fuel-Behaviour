@@ -1,0 +1,2 @@
+# AutoForenX-Intelligent-Forensic-Analysis-of-Vehicle-Fuel-Behaviour
+AutoForenX is an intelligent vehicle monitoring and forensic analysis system that uses machine learning to identify abnormal fuel behaviour. It analyses fuel level, speed, engine temperature, distance travelled and smoke emissions, and provides alerts, smoke stability checks, service requests, PDF reports and email communication in a web app.
