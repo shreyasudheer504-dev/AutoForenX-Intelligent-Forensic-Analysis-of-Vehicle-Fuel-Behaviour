@@ -6,7 +6,7 @@ working flow of the AutoForenX project.
 
 ## Architecture Diagram
 
-![AutoForenX Architecture](assets/system_architecture.webp)
+![AutoForenX Architecture]("C:\Users\VICTUS\Downloads\ChatGPT Image Dec 6, 2026, 11_02_44 AM.jpg")
 
 ## Main Components
 - Frontend Dashboard
