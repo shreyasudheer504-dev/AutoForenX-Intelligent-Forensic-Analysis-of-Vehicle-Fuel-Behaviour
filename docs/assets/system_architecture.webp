@@ -1,0 +1,102 @@
+# AutoForenX – System Architecture
+
+## 1. Overview
+
+AutoForenX follows a modular client-server architecture that integrates a web-based frontend, Flask backend, machine-learning engine, SQLite database and automated reporting system.
+
+The architecture enables vehicle parameter monitoring, fuel anomaly prediction, smoke stability analysis, alert generation and automated service documentation.
+
+## 2. Main Architectural Components
+
+### A. Frontend Layer
+Developed using HTML, CSS and JavaScript.
+
+Responsibilities:
+- Displays the vehicle monitoring dashboard.
+- Shows fuel level, speed, engine temperature and distance travelled.
+- Displays fuel anomaly predictions and risk levels.
+- Provides smoke analysis and service request interfaces.
+- Communicates with the Flask backend through HTTP requests.
+
+### B. Backend Layer
+Developed using Python and Flask.
+
+Responsibilities:
+- Handles frontend API requests.
+- Processes vehicle telemetry data.
+- Coordinates machine-learning predictions.
+- Performs smoke stability analysis.
+- Generates alerts for abnormal conditions.
+- Manages authentication and service requests.
+
+### C. Machine Learning Layer
+Uses a trained Logistic Regression model.
+
+Responsibilities:
+- Analyses vehicle and fuel-related input features.
+- Evaluates abnormal fuel consumption patterns.
+- Calculates prediction probabilities.
+- Classifies fuel behaviour into Normal, Suspected and Detected categories.
+- Determines corresponding risk levels.
+
+### D. Database Layer
+Uses SQLite for local data storage.
+
+Stores:
+- User information.
+- OTP verification records.
+- Vehicle monitoring logs.
+- Fuel anomaly predictions.
+- Historical vehicle data.
+
+### E. Reporting and Communication Layer
+
+Uses ReportLab and SMTP email services.
+
+Responsibilities:
+- Generates automated vehicle forensic reports in PDF format.
+- Includes vehicle parameters, fuel analysis, smoke status and alerts.
+- Sends service reports through email.
+
+## 3. System Workflow
+
+1. The user accesses the AutoForenX web application.
+2. The frontend communicates with the Flask backend.
+3. The backend generates simulated vehicle telemetry or processes the available vehicle data.
+4. Vehicle parameters are processed and analysed.
+5. The machine-learning model predicts abnormal fuel behaviour.
+6. Smoke stability logic evaluates recent smoke readings across multiple cycles.
+7. The processed information and vehicle logs are stored in SQLite.
+8. Prediction results and alerts are displayed on the dashboard.
+9. When a service request is submitted, the system generates a PDF forensic report and sends it through email.
+
+## 4. Technology Stack
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Python, Flask
+- **Machine Learning:** Scikit-learn
+- **Model:** Logistic Regression
+- **Database:** SQLite
+- **Numerical Processing:** NumPy
+- **PDF Generation:** ReportLab
+- **Email Communication:** SMTP
+- **Model Storage:** Pickle / Joblib
+
+## 5. Architectural Highlights
+
+- Modular client-server implementation.
+- Machine-learning-based fuel anomaly analysis.
+- Multi-parameter vehicle monitoring.
+- Smoke stability validation.
+- Database-backed monitoring history.
+- Automated PDF report generation.
+- Email-based service communication.
+
+## 6. Future Enhancements
+
+- Integration with real-time IoT vehicle sensors.
+- Advanced machine-learning models.
+- Improved authentication and data security.
+- Cloud-based vehicle monitoring.
+- Explainable AI for prediction interpretation.
+
