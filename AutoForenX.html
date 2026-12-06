@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AutoForenX Dashboard</title>
+  <link rel="stylesheet" href="AutoForenX.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body onload="loadUser(); startLiveData(); loadChart();">
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="brand">
+    <img src="logo.png" class="top-logo">
+  </div>
+
+  <div class="top-right">
+    <span id="username"></span>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+
+<div class="main">
+
+  <!-- SIDEBAR -->
+<div class="sidebar">
+
+  <a href="AutoForenX.html" class="nav-link" data-title="Dashboard">
+    <i class="fa-solid fa-gauge-high"></i>
+  </a>
+
+  <a href="fuel.html" class="nav-link" data-title="Fuel">
+    <i class="fa-solid fa-gas-pump"></i>
+  </a>
+
+  <a href="smoke.html" class="nav-link" data-title="Smoke">
+    <i class="fa-solid fa-smog"></i>
+  </a>
+
+  <a href="service.html" class="nav-link" data-title="Service">
+    <i class="fa-solid fa-screwdriver-wrench"></i>
+  </a>
+
+</div>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard">
+
+    <!-- METRICS -->
+    <div class="metrics">
+
+      <div class="metric" id="mileageCard">
+        Mileage<br><b id="mileage">--</b>
+      </div>
+
+      <div class="metric" id="fuelCard">
+        Fuel<br><b id="fuelMetric">--</b>
+      </div>
+
+      <div class="metric" id="smokeCard">
+        Smoke<br><b id="smokeMetric">--</b>
+      </div>
+
+      <div class="metric" id="tempCard">
+        Temp<br><b id="tempMetric">--</b>
+      </div>
+
+    </div>
+
+    <!-- MID GRID (UNCHANGED DESIGN) -->
+    <div class="mid-grid">
+
+      <!-- BIG PANEL WITH CHART -->
+      <div class="panel big">
+        <h3>Mileage Trend</h3>
+        <canvas id="mileageChart"></canvas>
+      </div>
+
+      <div class="panel">
+        <h3>Fuel Behavior</h3>
+        <p>Fuel Level: <b id="fuelValue">--</b></p>
+        <p>Status: <b id="fuelStatus">--</b></p>
+        <p>Speed: <b id="speedValue">--</b> km/h</p>
+      </div>
+
+      <div class="panel">
+        <h3>Smoke & Emission</h3>
+        <p>Smoke Level: <b id="smokeValue">--</b></p>
+        <p>Engine Temp: <b id="tempValue">--</b> °C</p>
+        <p>Emission Status: <b id="emissionStatus">--</b></p>
+      </div>
+
+    </div>
+
+    <!-- ALERT -->
+    <div class="alert-box" id="alertBox">
+      <!-- Alerts will appear here -->
+    </div>
+
+    <div class="panel">
+      <h3>Explainable AI - Fuel Analysis</h3>
+
+      <p>Status: <b id="xaiStatus">--</b></p>
+      <p>Probability Of Fuel Spam: <b id="xaiConfidence">--</b>%</p>
+      <p>Risk Level: <b id="xaiRisk">--</b></p>
+
+      <ul id="xaiReasons">
+        <li>Analyzing fuel behavior...</li>
+      </ul>
+    </div>
+
+    <button class="service-btn fraud-btn" onclick="triggerFuelFraud()">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      Simulate Fuel Fraud
+    </button>
+
+
+    <button class="service-btn" onclick="goService()">Request Service</button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
