@@ -1,10 +1,10 @@
 # AutoForenX-Intelligent-Forensic-Analysis-of-Vehicle-Fuel-Behaviour
 AutoForenX is an intelligent vehicle monitoring and forensic analysis system that uses machine learning to identify abnormal fuel behaviour. It analyses fuel level, speed, engine temperature, distance travelled and smoke emissions, and provides alerts, smoke stability checks, service requests, PDF reports and email communication in a web app.
 
-## 📌 Problem Statement
+##  Problem Statement
 Fuel theft, abnormal fuel consumption, vehicle performance issues, and engine-related problems can cause financial losses and reduce vehicle efficiency. Traditional monitoring methods make it difficult to identify these issues quickly. AutoForenX provides an automated system that analyzes vehicle parameters and detects suspicious activities using Machine Learning techniques.
 
-## 🎯 Objectives
+##  Objectives
 - Detect abnormal fuel consumption and possible fuel misuse.
 - Identify sudden fuel level drops.
 - Calculate and monitor vehicle mileage.
@@ -13,14 +13,14 @@ Fuel theft, abnormal fuel consumption, vehicle performance issues, and engine-re
 - Monitor vehicle performance and maintenance requirements.
 - Generate automated vehicle service reports.
 
-## 💡 Motivation
+##  Motivation
 - Increasing fuel prices and fuel misuse.
 - Need to identify suspicious fuel consumption.
 - Importance of vehicle performance monitoring.
 - Early identification of possible fuel leakage.
 - Automation of vehicle maintenance and forensic analysis.
 
-## 📊 System Overview
+##  System Overview
 - Web-based vehicle monitoring system.
 - Machine Learning-based fuel spam detection.
 - Real-time dashboard updates.
@@ -28,7 +28,7 @@ Fuel theft, abnormal fuel consumption, vehicle performance issues, and engine-re
 - Engine smoke condition monitoring.
 - Automated service report generation.
 
-## 🧾 System Parameters
+##  System Parameters
 **Vehicle Monitoring**
 - Vehicle Speed – Current vehicle speed.
 - Distance Travelled – Total distance covered.
@@ -48,7 +48,7 @@ Fuel theft, abnormal fuel consumption, vehicle performance issues, and engine-re
 - White Smoke – Indicates possible engine or coolant-related issues.
 - Blue Smoke – Indicates possible engine oil burning.
 
-## ⚙️ Feature Engineering
+##  Feature Engineering
 - Mileage Calculation = Distance Travelled ÷ Fuel Consumed.
 - Average Mileage Calculation.
 - Mileage Deviation Analysis.
@@ -57,14 +57,14 @@ Fuel theft, abnormal fuel consumption, vehicle performance issues, and engine-re
 - Fuel Spam Probability Prediction using an 11-feature input vector.
 - Classification into Normal, Suspected, and Detected categories.
 
-## 🧹 Data Preprocessing
+##  Data Preprocessing
 - Prepared and processed vehicle fuel data.
 - Handled missing and inconsistent values.
 - Encoded categorical features.
 - Prepared input features for Machine Learning models.
 - Applied class balancing during model evaluation.
 
-## 🤖 Machine Learning Models Used
+##  Machine Learning Models Used
 - Logistic Regression
 - Decision Tree
 - Random Forest
@@ -79,14 +79,14 @@ Reported model accuracies:
 
 The Logistic Regression model is used to estimate the probability of fuel spam.
 
-## 📈 Evaluation Metrics
+##  Evaluation Metrics
 - Accuracy
 - Precision
 - Recall
 - F1 Score
 - Confusion Matrix
 
-## 🚘 Additional Features
+##  Additional Features
 - Dashboard refreshes every 5 seconds.
 - Fuel leakage suspicion when a sudden fuel drop occurs without vehicle movement.
 - Comparison with manufacturer mileage.
@@ -97,7 +97,7 @@ The Logistic Regression model is used to estimate the probability of fuel spam.
 - Email-based report delivery.
 - OTP-based user registration with 60-second validation.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python
 - Machine Learning
 - Scikit-learn
@@ -109,10 +109,10 @@ The Logistic Regression model is used to estimate the probability of fuel spam.
 - Pickle
 - ReportLab
 
-## ✅ Conclusion
+##  Conclusion
 AutoForenX provides an intelligent approach to vehicle monitoring and forensic analysis. By combining Machine Learning-based fuel spam detection, mileage analysis, fuel level monitoring, and engine smoke analysis, the system helps identify abnormal vehicle conditions and possible fuel misuse. Automated alerts and service reports improve monitoring efficiency and support better vehicle maintenance.
 
-## 🔮 Future Scope
+##  Future Scope
 - Integration with real-time IoT vehicle sensors.
 - GPS-based vehicle tracking.
 - Advanced fuel theft detection.
@@ -121,7 +121,7 @@ AutoForenX provides an intelligent approach to vehicle monitoring and forensic a
 - Advanced Deep Learning-based vehicle analysis.
 - Integration with live vehicle diagnostic systems.
 
-## 👥 Team Members
+##  Team Members
 - SHREYA SUDHEER U
 - SALMANUL FARIS 
 - SHEIZA MACKBOOL SHAFEEK PADATH 
