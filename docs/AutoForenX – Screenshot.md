@@ -1,7 +1,7 @@
 # AutoForenX – Screenshot Documentation
 ## 1. Login Page
 
-
+![AutoForenX Architecture Explaination](assets/WhatsAppImage2026-12-06at12.58.12PM(9).jpeg)
 
 
 The Login Page is the authentication interface of the AutoForenX system. It provides a secure entry point for registered users to access the vehicle monitoring platform.
