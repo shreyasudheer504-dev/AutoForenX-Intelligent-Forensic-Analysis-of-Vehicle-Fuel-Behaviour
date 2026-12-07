@@ -9,7 +9,7 @@ and SQLite database.
 
 ## Architecture Diagram
 
-![AutoForenX Architecture](system-architecture.webp)
+![AutoForenX Architecture](system-architecture.webp.jpg)
 
 ## Main Components
 
