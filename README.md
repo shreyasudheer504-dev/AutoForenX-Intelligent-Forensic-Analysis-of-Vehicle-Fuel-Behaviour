@@ -126,5 +126,6 @@ AutoForenX provides an intelligent approach to vehicle monitoring and forensic a
 - SALMANUL FARIS 
 - SHEIZA MACKBOOL SHAFEEK PADATH 
 
-**GitHub Repository:**  
-https://github.com/shreyasudheer504-dev/fuel-spam-project
+- LinkedIn: https://www.linkedin.com/in/shreya-sudheer-7641b9345/
+- GitHub: https://github.com/shreyasudheer504-dev
+
